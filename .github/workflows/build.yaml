@@ -63,6 +63,7 @@ jobs:
           cat ./custom/captive.txt >> ./data/connectivity-check
           cat ./custom/direct.txt >> ./data/geolocation-cn
           cat ./custom/tiktok.txt >> ./data/tiktok
+          cat ./custom/twitter.txt >> ./data/twitter
 
       - name: Build
         run: |
